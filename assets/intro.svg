@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="48" viewBox="0 0 680 48" role="img">
+<title>Hi, I'm Juliana. I build software and explore AI agents.</title>
+<defs><clipPath id="typing"><rect width="0" height="48"><animate attributeName="width" values="0;680;680;0" keyTimes="0;.5;.9;1" dur="9s" repeatCount="indefinite"/></rect></clipPath></defs>
+<style>.static{display:none}text{fill:#245fd6}@media(prefers-color-scheme:dark){text{fill:#91cfff}}@media(prefers-reduced-motion:reduce){.animated{display:none}.static{display:block}}</style>
+<g class="animated" clip-path="url(#typing)"><text x="1" y="30" font-family="monospace" font-size="20">Hi, I'm Juliana. Let's engineer what comes next.</text></g>
+<text class="static" x="1" y="30" font-family="monospace" font-size="20">Hi, I'm Juliana. Let's engineer what comes next.</text>
+</svg>

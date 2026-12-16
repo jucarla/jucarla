@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img">
+<title>Juliana Carla — software, intelligence and physical systems</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080f25"/><stop offset=".62" stop-color="#132751"/><stop offset="1" stop-color="#254aa0"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#42d8ed"/><stop offset=".55" stop-color="#4c83ff"/><stop offset="1" stop-color="#c2b0ff"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#92b4fa" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="16" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="16" fill="url(#grid)"/>
+<g stroke="#7d9fd9" stroke-opacity=".35" fill="none" stroke-width="1.4">
+ <path d="M828 86h70l22 22h84v64h80M850 238h54l24-24h76v-42M920 108V66h114M1004 214v57h74"/>
+ <rect x="971" y="138" width="66" height="66" rx="8"/>
+ <circle cx="1084" cy="172" r="25"/><circle cx="1084" cy="172" r="39" stroke-dasharray="3 8"/>
+ <path d="M900 290h220M1118 50v240" stroke-dasharray="4 7"/>
+</g>
+<g fill="#51d8ed"><circle cx="828" cy="86" r="4"/><circle cx="850" cy="238" r="4"/><circle cx="1034" cy="66" r="4"/><circle cx="1078" cy="271" r="4"/></g>
+<path d="M971 172h12l8-16 11 32 9-16h26" fill="none" stroke="url(#line)" stroke-width="2.5"/>
+<rect x="54" y="51" width="36" height="3" fill="#4ee1ed"/>
+<text x="105" y="59" fill="#bdcfff" font-family="monospace" font-size="14" letter-spacing="3">ENGINEERING / AI / AUTOMATION</text>
+<text x="50" y="147" fill="#f5f7ff" font-family="Trebuchet MS, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Juliana Carla</text>
+<text x="54" y="192" fill="#c8d6f2" font-family="Trebuchet MS, sans-serif" font-size="23">Connecting software, intelligence and physical systems.</text>
+<path d="M54 228h650" stroke="url(#line)" stroke-width="2"/>
+<text x="54" y="274" fill="#c2b0ff" font-family="monospace" font-size="15">FORWARD DEPLOYED SOFTWARE ENGINEER</text>
+<text x="54" y="302" fill="#9cb5d8" font-family="monospace" font-size="13" letter-spacing="1">SÃO PAULO, BRAZIL · ALWAYS CURIOUS</text>
+</svg>
