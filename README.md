@@ -13,14 +13,16 @@
 
 I'm **Juliana Carla Santos da Silva**, a Forward Deployed Software Engineer at **MOVEdot (YC F25)**, based in **São Paulo, Brazil**. I have approximately six years of experience in software engineering and a background in **Control and Automation Engineering at SENAI CIMATEC**. Previously, I worked as a research assistant at **Fraunhofer in Germany**. I’m currently pursuing a **postgraduate specialization in Systems Engineering**.
 
-I'm interested in how **AI agents, systems engineering and industrial automation** can work together to solve real problems. Motorsport engineering is another source of curiosity: software decisions become especially interesting when they meet physical constraints.
+I love **engineering in general** and exploring how **technology** can solve real problems. My current interests include **AI agents, systems engineering and software development**. Motorsport engineering is another source of curiosity: software decisions become especially interesting when they meet physical constraints.
 
 ```python
 juliana = {
     "focus": [
         "AI agents",
         "systems engineering",
-        "industrial automation",
+        "software development",
+        "engineering",
+        "technology",
     ],
     "approach": "Build. Verify. Learn.",
     "languages": ["Portuguese", "English"],
